@@ -8,12 +8,13 @@ import { getFirestore } from 'firebase/firestore';
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "your-api-key",
-  authDomain: "your-project.firebaseapp.com",
-  projectId: "your-project-id",
-  storageBucket: "your-project.appspot.com",
-  messagingSenderId: "123456789",
-  appId: "your-app-id"
+    apiKey: "AIzaSyB_4pIkcSafwN40pHQhqTUQzZD_kGkvjG0",
+    authDomain: "talksy-pro.firebaseapp.com",
+    projectId: "talksy-pro",
+    storageBucket: "talksy-pro.firebasestorage.app",
+    messagingSenderId: "375186474902",
+    appId: "1:375186474902:web:fa424ad9ee312990debfb7",
+    measurementId: "G-FEWD8NWQ4Q"
 };
 
 // Initialize Firebase
